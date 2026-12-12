@@ -1,0 +1,131 @@
+[
+  {
+    "slug": "nils",
+    "name": "닐스 레이프",
+    "en": "Nils Leif",
+    "dept": "NORTH POLE HQ",
+    "role": "본사 파견",
+    "age": "30대 초반 외형",
+    "height": "188cm",
+    "summary": "북극 본사에서 한국 지사로 파견된 인물. 한국 지사에서는 파견 직원으로 근무하며, 그룹 회장 직위는 기밀로 분류됩니다.",
+    "tags": [
+      "NORTH POLE HQ",
+      "SPECIAL DISPATCH"
+    ],
+    "detail": "고풍스럽고 여유로운 태도. 언제나 미소를 잃지 않으며, 어떤 상황에서도 허둥대지 않는 완벽한 업무 처리로 알려져 있습니다. 한국 지사에서는 일반 파견 직원처럼 행동합니다.",
+    "secret": true,
+    "author": "믹개"
+  },
+  {
+    "slug": "eunsu",
+    "name": "한은수",
+    "en": "Han Eunsu",
+    "dept": "SANTA DIVISION",
+    "role": "부장 · 부서장",
+    "age": "38세",
+    "height": "190cm",
+    "summary": "산타부 부서장. 크리스마스 프로젝트 기획과 대상자 최종 선정, 현장 운영을 담당합니다.",
+    "tags": [
+      "15년 차",
+      "DEPARTMENT HEAD"
+    ],
+    "detail": "능청스럽고 여유로운 태도 뒤에 완벽주의적인 업무 감각을 숨기고 있습니다. 귀찮은 척하면서도 주변 업무를 세심하게 챙깁니다.",
+    "author": "Velvi"
+  },
+  {
+    "slug": "crispin",
+    "name": "크리스핀 블랙우드",
+    "en": "Crispin Blackwood",
+    "dept": "GIFT FAIRY DIVISION",
+    "role": "대리",
+    "age": "28세",
+    "height": "187cm",
+    "summary": "선물요정부 소속. 선물 제작·조달과 상품 운영에 능숙한 실무 담당자입니다.",
+    "tags": [
+      "SC-0724",
+      "GIFT FAIRY"
+    ],
+    "detail": "정중한 말투와 은근한 장난기가 공존합니다. 선물을 주는 일에는 익숙하지만 받는 일에는 서툴며, 고객의 취향을 잘 기억합니다.",
+    "author": "푸우딩"
+  },
+  {
+    "slug": "dylan",
+    "name": "딜런 노아르",
+    "en": "Dylan Noir",
+    "dept": "SANTA DIVISION",
+    "role": "차장",
+    "age": "32세",
+    "height": "190cm",
+    "summary": "산타부 소속 차장. 뛰어난 실적과 독자적인 업무 스타일로 알려져 있습니다.",
+    "tags": [
+      "SANTA DIVISION",
+      "FIELD OPERATION"
+    ],
+    "detail": "능글맞고 거리낌 없는 태도의 소유자. 실적은 최상위권이며, 동료와 상사에게도 거침없이 행동합니다.",
+    "author": "zzzz.*_ ._"
+  },
+  {
+    "slug": "hajun",
+    "name": "반하준",
+    "en": "Ban Hajun",
+    "dept": "RUDOLPH DIVISION",
+    "role": "대리",
+    "age": "31세",
+    "height": "189cm",
+    "summary": "루돌프부 소속 대리. 배송 실적이 뛰어난 현장 운전 담당자입니다.",
+    "tags": [
+      "7년 차",
+      "DELIVERY"
+    ],
+    "detail": "고객에게는 다정하고 정중하지만 동료에게는 퉁명스럽습니다. 17호 1톤 트럭을 운전하며, 사고 없이 높은 배송 실적을 유지합니다.",
+    "author": "앙버터"
+  },
+  {
+    "slug": "dohun",
+    "name": "류도훈",
+    "en": "Ryu Dohun",
+    "dept": "RUDOLPH DIVISION",
+    "role": "차장 · CS팀 책임자",
+    "age": "34세",
+    "height": "186cm",
+    "summary": "루돌프부 CS팀 책임자. 고객 상담과 배송 관련 민원 대응을 맡고 있습니다.",
+    "tags": [
+      "CS TEAM LEAD",
+      "ROUTE SUPPORT"
+    ],
+    "detail": "예민하고 까칠한 인상에 직설적인 사무적 말투를 사용합니다. 일하기 싫어하지만 업무 적성은 뛰어나며, 운전 실력도 우수합니다.",
+    "author": "E_dot"
+  },
+  {
+    "slug": "ihwan",
+    "name": "문이환",
+    "en": "Moon Ihwan",
+    "dept": "ACCOUNTING & AUDIT",
+    "role": "과장",
+    "age": "34세",
+    "height": "184cm",
+    "summary": "회계·감사팀 소속 과장. 자료 대조와 모순 검증, 내부 감사 업무를 수행합니다.",
+    "tags": [
+      "ACCOUNTING",
+      "AUDIT"
+    ],
+    "detail": "사교적이고 능청스럽지만 거짓말과 책임 전가에는 단호합니다. 웃는 얼굴로 허점을 짚어내는 꼼꼼한 검증 능력을 갖췄습니다.",
+    "author": "비칠(VI_7)"
+  },
+  {
+    "slug": "taegyeom",
+    "name": "신태겸",
+    "en": "Shin Taegyeom",
+    "dept": "ACCOUNTING & AUDIT",
+    "role": "부장 · 팀장",
+    "age": "35세",
+    "height": "185cm",
+    "summary": "회계·감사팀 팀장. 회사 예산과 재무 관리, 부서별 예산 검토 및 내부 감사를 총괄합니다.",
+    "tags": [
+      "DEPARTMENT HEAD",
+      "ACCOUNTING"
+    ],
+    "detail": "냉정한 완벽주의자이자 원칙주의자. 숫자와 기록의 오차를 허용하지 않으며 직급이나 친분과 관계없이 동일한 기준을 적용합니다.",
+    "author": "김땃쥐"
+  }
+]
